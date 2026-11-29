@@ -22,7 +22,7 @@ window.PORTFOLIO_CONTENT = {
     'trello-demo': {title:'GPT × Trello — 업무 자동화 시연',label:'WORKFLOW / DEMO',url:'https://youtu.be/fC9phJB7e6w',poster:'assets/images/ai-trello-proof.webp',actionLabel:'Trello 자동화 영상'}
   },
   documents: {
-    overview: {title:'포트폴리오 전체 개요',path:'assets/documents/포트폴리오 개요_윤장혁.pdf?v=neople-20261129',kind:'full',note:'포트폴리오 전체 개요 · 29페이지'},
+    overview: {title:'포트폴리오 전체 개요',path:'assets/documents/포트폴리오 개요_윤장혁.pdf?v=neople-20261129-jeju',kind:'full',note:'포트폴리오 전체 개요 · 29페이지'},
     stealth: {title:'잠입 액션 창작 레벨 기획서',path:'assets/documents/잠입액션 창작 레벨_포트폴리오_윤장혁.pdf',kind:'full',note:'창작 레벨 기획서 전체 원본 · 56페이지'},
     lineage: {title:'리니지 W 일반 몬스터 AI 역기획서',path:'assets/documents/일반 몬스터 AI 시스템_포트폴리오_윤장혁.pdf',kind:'full',note:'일반 몬스터 AI 역기획서 전체 원본 · 18페이지'},
     split: {title:'SPLIT GIGDC 2023 상세 기획서',path:'assets/documents/SPLIT_GIGDC 상세기획서_윤장혁.pdf',kind:'full',note:'GIGDC 2023 출품 상세 기획서 · 16페이지'},
